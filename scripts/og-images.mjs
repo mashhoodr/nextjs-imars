@@ -94,6 +94,8 @@ function imageSize(file) {
 
 /** First local image referenced in the body, if it is landscape enough. */
 function usableArt(body, frontmatter) {
+  // Diagrams and tables crop badly; `ogCard: true` asks for the typeset card instead.
+  if (frontmatter?.ogCard) return null;
   const candidates = [];
   // A video poster is a deliberate, well-cropped still — prefer it.
   if (frontmatter?.video?.poster) candidates.push(frontmatter.video.poster);
