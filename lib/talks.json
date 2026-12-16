@@ -1,5 +1,15 @@
 [
   {
+    "title": "Building Software Factories with Antigravity",
+    "id": "94",
+    "created": "2026-11-28",
+    "location": "DevFest Pakistan 2026, GDG Live Pakistan, Online",
+    "description": "A hands-on Builders Track workshop for the DevFest Pakistan 2026 Buildathon: using Antigravity to set up a software factory and orchestrate agents that build at scale.",
+    "audienceType": "trained",
+    "video": "https://www.youtube.com/watch?v=O8SIYGjlVKI",
+    "featured": true
+  },
+  {
     "title": "SI for Small Business: Work Smarter, Grow Faster",
     "id": "93",
     "created": "2026-11-24",
