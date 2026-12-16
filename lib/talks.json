@@ -5,6 +5,7 @@
     "created": "2026-11-28",
     "location": "DevFest Pakistan 2026, GDG Live Pakistan, Online",
     "description": "A hands-on Builders Track workshop for the DevFest Pakistan 2026 Buildathon: using Antigravity to set up a software factory and orchestrate agents that build at scale.",
+    "audience": 120,
     "audienceType": "trained",
     "video": "https://www.youtube.com/watch?v=O8SIYGjlVKI",
     "featured": true
