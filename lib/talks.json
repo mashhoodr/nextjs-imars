@@ -1,6 +1,18 @@
 [
   {
     "title": "Building Software Factories with Antigravity",
+    "id": "95",
+    "created": "2026-12-12",
+    "location": "GDG Kolachi DevFest 2026, Karachi, Pakistan",
+    "description": "A live demo of a software factory built with Google Antigravity: agents pick up a ticket, build the feature and ship it through tests and a guard check, with a look at verification, inner and outer loops, and where deterministic checks belong.",
+    "audience": 500,
+    "audienceType": "attended",
+    "link": "https://www.linkedin.com/posts/devfestkarachi2026-gdgkolachi-mashhoodrastgar-share-7535965414401687552-dEzD",
+    "featured": true,
+    "image": "/talks/2026-12-12-building-software-factories-with-antigravity.jpg"
+  },
+  {
+    "title": "Building Software Factories with Antigravity",
     "id": "94",
     "created": "2026-11-28",
     "location": "DevFest Pakistan 2026, GDG Live Pakistan, Online",
